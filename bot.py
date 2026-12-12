@@ -14,7 +14,7 @@ from aiogram.fsm.context import FSMContext
 from aiogram.fsm.state import State, StatesGroup
 from aiogram.fsm.storage.memory import MemoryStorage
 
-BOT_TOKEN        = "8966602990:AAG0NpXjiwfyHsLm_8WrzgWjJ1NbEVoY2fg"
+BOT_TOKEN        = "9188465317:AAFyUyYGBBI8qvv-gCdYVK2ApSwonUQA8ec"
 ADMIN_IDS        = [8734322507]
 DB_PATH          = "bot.db"
 
